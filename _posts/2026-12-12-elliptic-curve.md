@@ -13,7 +13,7 @@ Also, explaining the application of it in a decryption of a cipher text.
 ## Cards
 
 <iframe
-  src="{{ '/assets/embeds/elliptic-curve-code-plot.html' | relative_url }}"
+  src="https://manatee-4kj84d.my.canva.site/"
   title="Elliptic Curve Code & Plot"
   width="100%"
   height="900"
