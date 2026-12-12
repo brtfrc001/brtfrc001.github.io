@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Serve Jekyll site locally",
+			"type": "shell",
+			"command": "bundle",
+			"args": [
+				"exec",
+				"jekyll",
+				"serve",
+				"--host",
+				"0.0.0.0",
+				"--port",
+				"4000",
+				"--livereload"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
