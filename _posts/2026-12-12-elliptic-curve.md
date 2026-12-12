@@ -6,7 +6,7 @@ toc: true
 mermaid: true
 ---
 
-This is a special post where "cards" explain my own implementation of elliptic curve cryptography, and you can view the complete script below it. 
+This is a special post where "cards" page explains my own implementation of elliptic curve cryptography. 
 
 Also, explaining the application of it in a decryption of a cipher text.
 
