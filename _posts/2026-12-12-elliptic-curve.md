@@ -15,7 +15,7 @@ Also, explaining the application of it in a decryption of a cipher text.
 <a href="https://manatee-4kj84d.my.canva.site/"
    target="_blank" rel="noopener"
    style="display:block; padding:16px 20px; border:1px solid #d6d6d6; border-radius:6px; text-decoration:none; color:inherit;">
-  <strong>Final Copy of Elliptic Curve (EC) Function</strong><br>
+  <strong>Elliptic curve cryptography</strong><br>
   <span style="font-size:0.85em; color:#666;">manatee-4kj84d.my.canva.site ↗</span>
 </a>
 
