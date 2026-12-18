@@ -6,7 +6,7 @@ toc: true
 mermaid: true
 ---
 
-This is a special post where "cards" page - made with Canva - to explain my own implementation of elliptic curve cryptography. It is true that there is no need to reinvent the wheel, but hey! don't hate on me just for being enthusiast about something. 
+This is a special post where "cards" page - made with Canva - explains my own implementation of elliptic curve cryptography. It is true that there is no need to reinvent the wheel, but hey! don't hate on me just for being enthusiast about something. 
 
 Also, I discuss the application of it in decryption script of a cipher text.
 
