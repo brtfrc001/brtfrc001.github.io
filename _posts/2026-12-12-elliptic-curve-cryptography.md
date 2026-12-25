@@ -4,6 +4,7 @@ tags:
   - elliptic-curve
 toc: true
 mermaid: true
+hide_image: true
 image: assets/images/elliptic-curve-crypto/preview.gif
 ---
 
