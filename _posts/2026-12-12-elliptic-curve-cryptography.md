@@ -4,22 +4,39 @@ tags:
   - elliptic-curve
 toc: true
 mermaid: true
+image: assets/images/elliptic-curve-crypto/preview.gif
 ---
 
-This is a special post where "cards" page - made with Canva - explains my own implementation of elliptic curve cryptography. It is true that there is no need to reinvent the wheel, but hey! don't hate on me just for being enthusiast about something. 
+This is a special post where "ECC Demo Cards" - made with Canva - explains my own implementation of Elliptic Curve Cryptography (ECC). It is true that there is no need to reinvent the wheel, but hey! don't hate on me just for being enthusiast about something. 
 
 Also, I discuss the application of it in decryption script of a cipher text.
 
-## Cards
+## ECC Demo Cards
 
-<a href="https://manatee-4kj84d.my.canva.site/"
-   target="_blank" rel="noopener"
-   style="display:block; padding:16px 20px; border:1px solid #d6d6d6; border-radius:6px; text-decoration:none; color:inherit;">
-  <strong>Elliptic curve cryptography</strong><br>
-  <span style="font-size:0.85em; color:#666;">manatee-4kj84d.my.canva.site ↗</span>
-</a>
+<figure class="my-3">
+  <a
+    href="https://manatee-4kj84d.my.canva.site/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="d-block border rounded p-3 text-decoration-none"
+    style="color: inherit;"
+  >
+    <strong>Elliptic Curve Cryptography</strong><br>
+    <span class="small text-muted">manatee-4kj84d.my.canva.site ↗</span>
+    <img
+      src="{{ '/assets/img/elliptic-curve-crypto/preview.gif' | relative_url }}"
+      alt="Demo cards preview"
+      loading="lazy"
+      class="w-100 rounded mt-3 d-block"
+      style="height: auto;"
+    >
+  </a>
+  <figcaption class="text-center">See demo cards →</figcaption>
+</figure>
 
-## Elliptic Curve script
+## ECC Script
+
+This is the complete code, of ECC implementation, again it is explained in detail with plots and diagrams in the cards via link above.
 
 ```python
 def P_at_O(P):
@@ -120,7 +137,7 @@ if __name__ == '__main__':
 
 ## How it works in application?
 
-In my public gist [DecryptEllipticCurve](https://gist.github.com/brtfrc001/ac433a571b5b046baea6e3aa0c47055a#file-my_ec_calculation-py-) I shared two scripts, one which is explained in this post, the other is a decryption of cipher text that was encrypted using AES, however the key is the value which you're supposed to arrive to, by calculating elliptic curve point addition, with a starting point P, then you find the new point Q and use its x-coordinate as the key, you see this is a shared key, but only the two parties that have 'n' - the secret value - can calculate it.
+In my public gist [DecryptEllipticCurve](https://gist.github.com/brtfrc001/ac433a571b5b046baea6e3aa0c47055a#file-my_ec_calculation-py-) I shared two scripts, one is demonstrated above, the other is a decryption script of cipher text that was encrypted using AES, however the key is the value which you're supposed to arrive to, by calculating elliptic curve point addition, with a starting point P, then you find the new point Q and use its x-coordinate as the key, you see this is a shared key, but only the two parties that have 'n' - the secret value - can calculate it.
 
 That is mainly what is meant by: Elliptic Curve Diffie-Hellman. 
 
