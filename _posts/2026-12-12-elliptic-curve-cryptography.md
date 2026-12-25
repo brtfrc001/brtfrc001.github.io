@@ -4,7 +4,7 @@ tags:
   - elliptic-curve
 toc: true
 mermaid: true
-image: assets/images/elliptic-curve-crypto/preview.gif
+image: /assets/images/elliptic-curve-crypto/preview.gif
 ---
 
 This is a special post where "ECC Demo Cards" - made with Canva - explains my own implementation of Elliptic Curve Cryptography (ECC). It is true that there is no need to reinvent the wheel, but hey! don't hate on me just for being enthusiast about something. 
@@ -13,25 +13,14 @@ Also, I discuss the application of it in decryption script of a cipher text.
 
 ## ECC Demo Cards
 
+
 <figure class="my-3">
-  <a
-    href="https://manatee-4kj84d.my.canva.site/"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="d-block border rounded p-3 text-decoration-none"
-    style="color: inherit;"
-  >
-    <strong>Elliptic Curve Cryptography</strong><br>
-    <span class="small text-muted">manatee-4kj84d.my.canva.site ↗</span>
-    <img
-      src="{{ '/assets/img/elliptic-curve-crypto/preview.gif' | relative_url }}"
-      alt="Demo cards preview"
-      loading="lazy"
-      class="w-100 rounded mt-3 d-block"
-      style="height: auto;"
-    >
-  </a>
-  <figcaption class="text-center">See demo cards →</figcaption>
+<a href="https://manatee-4kj84d.my.canva.site/" target="_blank" rel="noopener noreferrer" class="d-block border rounded p-3 text-decoration-none" style="color: inherit;">
+<strong>Elliptic Curve Cryptography</strong><br>
+<span class="small text-muted">manatee-4kj84d.my.canva.site ↗</span>
+<img src="/assets/img/elliptic-curve-crypto/preview.gif" alt="Demo cards preview" loading="lazy" class="w-100 rounded mt-3 d-block" style="height: auto;">
+</a>
+<figcaption class="text-center">See demo cards →</figcaption>
 </figure>
 
 ## ECC Script
