@@ -7,7 +7,7 @@ mermaid: true
 share: true
 media_subpath: /assets/images/crafting_payload_section_injection
 hide_image: true
-image: assets/images/crafting_payload_section_injection/image%202.png
+image: image%202.png
 ---
 
 In this post, we'll embed a reverse shell binary as a new section in a benign executable, which is referred to as section injection and identified by MITRE ATT&CK as "Obfuscated Files or Information: Embedded Payloads - ID: T1027.009" a technique used in stealth tactic by adversaries in malware development.
