@@ -10,6 +10,8 @@ slug: 2026-11-16-task11-write-custom-wazuh-detection-rules
 attachment:
   send: true
   folder: assets/images/task11-write-custom-wazuh-detection-rules
+hide_image: true
+image: assets/images/task11-write-custom-wazuh-detection-rules/Pasted%20image%2020261116152631.png
 ---
 
 In this post we're gonna write Wazuh detection rules and test them in real-time simulated attack.

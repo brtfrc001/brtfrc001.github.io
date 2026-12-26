@@ -5,6 +5,8 @@ tags: [ctf, write-up, cryptography, cyber-apocalypse, hack-the-box]
 toc: true
 math: true
 mermaid: ture
+hide_image: true
+image: assets/images/ctf/false_witness_writeup_screenshot.png
 ---
 
 Hi, This is a write-up for a challenge I solved in a CTF by Hack The Box.

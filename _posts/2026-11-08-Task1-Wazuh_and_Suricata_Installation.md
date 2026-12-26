@@ -7,6 +7,8 @@ toc: true
 mermaid: true
 share: true
 media_subpath: /assets/images/Task1-Wazuh_and_Suricata_Installation/
+hide_image: true
+image: assets/images/Task1-Wazuh_and_Suricata_Installation/Pasted%20image%2020261108174002.png
 ---
 
 I set up VM 1 with the Wazuh manager, indexer, and dashboard at 10.10.10.8, and they installed successfully. I also provisioned VM 2 at 10.10.10.9 to host the Suricata engine and the Wazuh agent.

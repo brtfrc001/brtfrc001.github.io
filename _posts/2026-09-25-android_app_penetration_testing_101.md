@@ -4,6 +4,8 @@ categories: Lab
 tags: pentesting android
 toc: true
 mermaid: true
+hide_image: true
+image: assets/images/lab/android-app-penetration-testing-101/Pasted%20image%2020260920190353.png
 ---
 
 This lab is a white-box pentest of a simple Android app I just made. It provides full access to the app's source and compiled code, allowing us to use Frida's method-hooking technique to intercept and manipulate the app's runtime logic directly.

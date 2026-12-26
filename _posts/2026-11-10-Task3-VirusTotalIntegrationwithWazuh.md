@@ -10,6 +10,8 @@ slug: 2026-11-10-Task3-VirusTotalIntegrationwithWazuh
 attachment:
   send: true
   folder: assets/images/Task3-VirusTotalIntegrationwithWazuh
+hide_image: true
+image: assets/images/Task3-VirusTotalIntegrationwithWazuh/Pasted%20image%2020261110205727.png
 ---
 
 VirusTotal is google's threat intelligence database, that checks all common detection engines for an IoC (file hash, IP address, etc.). 

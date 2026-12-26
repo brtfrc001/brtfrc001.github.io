@@ -10,6 +10,8 @@ slug: 2026-11-11-Task4-AbuseIPDbintegrationwithWazuh&Fail2banAutomationJail
 attachment:
   send: true
   folder: assets/images/Task4-AbuseIPDbintegrationwithWazuh&Fail2banAutomationJail
+hide_image: true
+image: assets/images/Task4-AbuseIPDbintegrationwithWazuh&Fail2banAutomationJail/Pasted%20image%2020261111230202.png
 ---
 
 AbuseIPDb is a project for reporting IPs associated with malicious activity, which records every IP address's reports and keeps a reputation score of it based on that.

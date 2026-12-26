@@ -7,6 +7,8 @@ toc: true
 mermaid: true
 share: true
 slug: 2026-11-09-Task2-suricata_wazuh_integration
+hide_image: true
+image: assets/images/Task2-suricata_wazuh_integration/Pasted%20image%2020261109202902.png
 ---
 
 This is the integration of IDS (Wazuh) with the network monitoring tool Suricata, below is the lab setup as we've established in the previous post.

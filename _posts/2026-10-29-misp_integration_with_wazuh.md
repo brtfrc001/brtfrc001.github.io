@@ -9,6 +9,8 @@ tags:
   - Tutorial
 toc: true
 mermaid: true
+hide_image: true
+image: assets/images/lab/misp-integration-with-wazuh/Pasted%20image%2020261028225445.png
 ---
 
 **MISP Intelligence Sharing Platform** (MISP) is an open-source software for sharing threat intelligence, integrating it into SIEM solution provides enrichment data about malware and all threat intelligence types by automatically correlating IoCs (Indicator of Compromise) that are detected with other documented IoCs in MISP database.

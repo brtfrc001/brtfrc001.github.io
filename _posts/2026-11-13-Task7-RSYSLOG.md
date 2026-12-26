@@ -10,6 +10,8 @@ slug: 2026-11-13-Task7-RSYSLOG
 attachment:
   send: true
   folder: assets/images/Task7-RSYSLOG
+hide_image: true
+image: assets/images/Task7-RSYSLOG/Pasted%20image%2020261114011042.png
 ---
 
 `rsyslog` is a logging daemon on Linux systems. It supports integration with modern observability tools such as Elasticsearch and in our case Wazuh. It also supports TLS, so it encrypts the logs before sending them over the network to keep system information secure.

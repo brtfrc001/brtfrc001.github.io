@@ -10,6 +10,8 @@ slug: 2026-11-15-Task8-suricata-network-sensor
 attachment:
   send: true
   folder: assets/images/Task8-suricata-network-sensor
+hide_image: true
+image: assets/images/Task8-suricata-network-sensor/Pasted%20image%2020261021213148.png
 ---
 
 In this lab we are converting the behavior of Suricata on the Wazuh agent machine, so that it has observability on network traffic of three machines, the host machine and the Wazuh sever virtual machine and itself (Wazuh agent endpoint virtual machine), we're gonna do that by setting an additional virtual network adapter (host-only) in VMware settings to both VMs and configuring Suricata to monitor its traffic.

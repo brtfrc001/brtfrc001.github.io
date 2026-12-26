@@ -13,6 +13,8 @@ slug: 2026-11-25-Task9-network-capture-analysis
 attachment:
   send: true
   folder: assets/images/Task9-network-capture-analysis
+hide_image: true
+image: assets/images/Task9-network-capture-analysis/Pasted%20image%2020261026145027.png
 ---
 
 

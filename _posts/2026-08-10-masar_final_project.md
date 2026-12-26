@@ -4,6 +4,8 @@ categories: Lab
 tags: pentesting web-security white-box
 toc: true
 mermaid: ture
+hide_image: true
+image: assets/images/lab/masar-final-project/07_sqli_login_page_baseline.png
 ---
 
 Before discussing the specific exploits, let’s point out the premise of this environment. I developed a custom web application named TechNest, intentionally planting OWASP Top 10 vulnerabilities into the PHP source to serve as a white-box testing environment. Because I wrote the codebase myself, it makes it completely unnecessary for me to run reconnaissance tools like Nmap or Gobuster; I already know exactly how the logic handles input.

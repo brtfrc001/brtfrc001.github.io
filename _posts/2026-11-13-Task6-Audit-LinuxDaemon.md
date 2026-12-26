@@ -10,6 +10,8 @@ slug: 2026-11-13-Task6-Audit-LinuxDaemon
 attachment:
   send: true
   folder: assets/images/Task6-Audit-LinuxDaemon
+hide_image: true
+image: assets/images/Task6-Audit-LinuxDaemon/Pasted%20image%2020261014212804.png
 ---
 
 Audit or `auditd` daemon is a service in Linux, it hooks the Linux kernel to watch system calls.
